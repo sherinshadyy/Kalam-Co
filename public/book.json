@@ -1,0 +1,149 @@
+{
+ "pages": 28,
+ "links": {
+  "1": [
+   {
+    "box": [
+     8.06,
+     37.71,
+     83.89,
+     3.12
+    ],
+    "to": 2,
+    "label": "Your Egyptian Arabic Pronunciation Guide"
+   },
+   {
+    "box": [
+     8.06,
+     48.12,
+     83.89,
+     3.23
+    ],
+    "to": 6,
+    "label": "Welcome to Egyptian Arabic!"
+   },
+   {
+    "box": [
+     8.06,
+     51.35,
+     83.89,
+     3.12
+    ],
+    "to": 7,
+    "label": "Your First Conversation"
+   },
+   {
+    "box": [
+     8.06,
+     54.48,
+     83.89,
+     3.23
+    ],
+    "to": 9,
+    "label": "Essential Vocabulary: Greetings"
+   },
+   {
+    "box": [
+     8.06,
+     57.71,
+     83.89,
+     3.23
+    ],
+    "to": 11,
+    "label": "Introducing Yourself"
+   },
+   {
+    "box": [
+     8.06,
+     60.94,
+     83.89,
+     3.23
+    ],
+    "to": 13,
+    "label": "Asking and Answering Questions"
+   },
+   {
+    "box": [
+     8.06,
+     64.17,
+     83.89,
+     3.23
+    ],
+    "to": 15,
+    "label": "Pronunciation Corner"
+   },
+   {
+    "box": [
+     8.06,
+     67.4,
+     83.89,
+     3.23
+    ],
+    "to": 17,
+    "label": "Grammar Corner: Who Are You Talking To?"
+   },
+   {
+    "box": [
+     8.06,
+     70.62,
+     83.89,
+     3.23
+    ],
+    "to": 19,
+    "label": "Useful Expressions: Being Polite"
+   },
+   {
+    "box": [
+     8.06,
+     73.85,
+     83.89,
+     3.23
+    ],
+    "to": 21,
+    "label": "Reading and Understanding"
+   },
+   {
+    "box": [
+     8.06,
+     77.08,
+     83.89,
+     3.12
+    ],
+    "to": 23,
+    "label": "Speaking and Practice"
+   },
+   {
+    "box": [
+     8.06,
+     80.21,
+     83.89,
+     3.23
+    ],
+    "to": 25,
+    "label": "Unit Review and Your First Mission"
+   },
+   {
+    "box": [
+     8.06,
+     90.94,
+     55.56,
+     3.23
+    ],
+    "to": 27,
+    "label": "Answer Key"
+   }
+  ],
+  "16": [
+   {
+    "box": [
+     30.0,
+     64.48,
+     40.0,
+     6.88
+    ],
+    "audio": true,
+    "label": "Play audio track U01-L01"
+   }
+  ]
+ }
+}

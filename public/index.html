@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kalam & Co. Book 01</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#17344a">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main id="gate" hidden>
+  <img src="/cover.jpg" alt="Kalam & Co. Book 01: Egyptian Arabic for Everyone, by Aia Waleed">
+  <form id="login">
+    <h1>Kalam & Co.</h1>
+    <p>Enter the access code you received with your book.</p>
+    <label for="code">Access code</label>
+    <input id="code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+    <button type="submit">Open the book</button>
+    <p id="err" role="alert"></p>
+  </form>
+</main>
+
+<div id="reader" hidden>
+  <div id="stage">
+    <button class="turn" id="prev" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+    <div id="fit"></div>
+    <button class="turn" id="next" aria-label="Next page"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+  </div>
+  <nav id="bar" aria-label="Book controls">
+    <button id="toc" aria-label="Contents" title="Contents"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+    <input id="seek" type="range" min="0" value="0" aria-label="Go to page">
+    <output id="num"></output>
+    <button id="open" aria-label="Open the full page" title="Open the full page"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M10.5 7.8v5.4M7.8 10.5h5.4"/></svg></button>
+    <button id="full" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+    <button id="out" aria-label="Close the book and sign out" title="Sign out"><svg viewBox="0 0 24 24"><path d="M14 4H5v16h9M10 12h11M17 8l4 4-4 4"/></svg></button>
+  </nav>
+</div>
+
+<div id="view" role="dialog" aria-modal="true" aria-label="Full page" hidden>
+  <div id="pan"><div id="sheet"></div></div>
+  <div id="tools">
+    <button id="vprev" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+    <output id="vnum"></output>
+    <button id="vnext" aria-label="Next page"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+    <button id="minus" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    <button id="plus" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+    <button id="close" aria-label="Back to the book"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+</div>
+<p id="toast" role="status"></p>
+<audio id="audio" preload="none"></audio>
+<noscript>Please turn on JavaScript to read the book.</noscript>
+<script src="/page-flip.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

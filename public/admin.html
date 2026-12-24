@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><title>Make an access code</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+</head>
+<body class="admin">
+<form id="login">
+  <h1>Access codes</h1>
+  <p>Make one code for each buyer. Their name appears faintly on every page.</p>
+  <label for="pw">Admin password</label><input id="pw" type="password" autocomplete="current-password" required>
+  <label for="nm">Buyer's name or email</label><input id="nm" autocomplete="off" maxlength="60" required>
+  <button type="submit">Make the code</button>
+  <p id="err" role="alert"></p>
+  <div id="result" hidden>
+    <h2 id="who"></h2>
+    <p>Personal link (opens the book in one tap)</p><pre id="link"></pre><button type="button" data-c="link">Copy the link</button>
+    <p style="margin-top:20px">Or the code by itself</p><pre id="codeOut"></pre><button type="button" data-c="codeOut">Copy the code</button>
+    <p style="margin-top:20px">Save this in your own list of buyers. The site doesn't keep one, and you need the code to cancel it later.</p>
+  </div>
+</form>
+<script src="/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "kalam-and-co-book",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kalam & Co. Book 01, Unit 01: online reader",
+  "scripts": { "dev": "node --env-file=.env scripts/dev.js" }
+}
